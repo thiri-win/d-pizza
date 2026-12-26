@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=Chewy&family=Signika:wght@300..700&display=swap');
+
+@import "tailwindcss";
+
+/* nav */
+nav {
+    @apply flex justify-between items-center p-4 relative bg-white;
+}
+
+nav>a[href="#home"] {
+    @apply w-10;
+}
+
+nav #toggle {
+    @apply lg:hidden;
+}
+
+nav #toggle img {
+    @apply w-7;
+}
+
+nav ul {
+    @apply absolute bg-white top-full left-0 w-full lg:block lg:static lg:w-auto;
+}
+
+nav ul li {
+    @apply lg:inline-block;
+}
+
+nav ul li a {
+    @apply uppercase font-[Chewy] text-lg text-[#ffa400] hover:text-black block px-5 py-5 lg:py-0;
+}
