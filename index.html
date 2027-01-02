@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Pizza</title>
     <link rel="shortcut icon" href="favicon.png" type="image/png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/tiny-slider/2.9.4/tiny-slider.css">
     <link rel="stylesheet" href="css/output.css">
 </head>
 <body>
@@ -12,7 +13,7 @@
     <nav>
         <a href="#home" id="logo"><img src="favicon.png" alt=""></a>
         <button id="toggle"><img src="gallery/icons8-menu.svg" alt=""></button>
-        <ul>
+        <ul class="hidden">
             <li><a href="#home">home</a></li>
             <li><a href="#about">about</a></li>
             <li><a href="#gallery">gallery</a></li>
@@ -20,6 +21,43 @@
         </ul>
     </nav>
 
+    <!-- home -->
+    <section id="home">
+        <div class="my-slider">
+            <div class="relative w-full h-120 border">
+                <img src="gallery/home-1.jpg" alt="" class="w-full h-full object-cover absolute">
+                <div class="absolute top-1/2 left-1/2 -translate-1/2 w-full h-full bg-linear-to-r from-black/50 to-gray-500/50 flex justify-center items-center">
+                    <div class="text-center">
+                        <h1 class="text-(--site-color) text-5xl uppercase mb-7">Freshly baked pizza</h1>
+                        <h2 class="text-white text-3xl uppercase mb-5">premium quality, finest ingredient</h2>
+                        <p class="text-white">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Aliquam veritatis doloribus at labore pariatur itaque iste.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="relative w-full h-120 border">
+                <img src="gallery/home-2.jpg" alt="" class="w-full h-full object-cover absolute">
+                <div class="absolute top-1/2 left-1/2 -translate-1/2 w-full h-full bg-linear-to-r from-black/50 to-gray-500/50 flex justify-center items-center">
+                    <div class="text-center">
+                        <h1 class="text-(--site-color) text-5xl uppercase mb-7">Freshly baked pizza</h1>
+                        <h2 class="text-white text-3xl uppercase mb-5">premium quality, finest ingredient</h2>
+                        <p class="text-white">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Aliquam veritatis doloribus at labore pariatur itaque iste.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="relative w-full h-120 border">
+                <img src="gallery/home-3.jpg" alt="" class="w-full h-full object-cover absolute">
+                <div class="absolute top-1/2 left-1/2 -translate-1/2 w-full h-full bg-linear-to-r from-black/50 to-gray-500/50 flex justify-center items-center">
+                    <div class="text-center">
+                        <h1 class="text-(--site-color) text-5xl uppercase mb-7">Freshly baked pizza</h1>
+                        <h2 class="text-white text-3xl uppercase mb-5">premium quality, finest ingredient</h2>
+                        <p class="text-white">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Aliquam veritatis doloribus at labore pariatur itaque iste.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/tiny-slider/2.9.2/min/tiny-slider.js"></script>
     <script src="js/main.js"></script>
 </body>
 </html>

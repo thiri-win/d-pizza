@@ -2,6 +2,23 @@
 
 @import "tailwindcss";
 
+:root {
+    --site-color: #ffa400;
+}
+
+* {
+    @apply font-[Signika];
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    @apply font-[Chewy];
+}
+
 /* nav */
 nav {
     @apply flex justify-between items-center p-4 relative bg-white;
@@ -28,5 +45,5 @@ nav ul li {
 }
 
 nav ul li a {
-    @apply uppercase font-[Chewy] text-lg text-[#ffa400] hover:text-black block px-5 py-5 lg:py-0;
+    @apply uppercase font-[Chewy] text-lg text-(--site-color) hover:text-black block px-5 py-5 lg:py-0;
 }
